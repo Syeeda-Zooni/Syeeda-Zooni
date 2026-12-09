@@ -3,7 +3,9 @@
 <img src="banner.png" alt="Syeeda Zooni - Cloud & DevOps Engineer" width="100%" />
 
 ![AWS Certified Cloud Practitioner](https://img.shields.io/badge/AWS-Certified%20Cloud%20Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Jenkins DevOps Advanced](https://img.shields.io/badge/Jenkins-DevOps%20Advanced-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![DevOps](https://img.shields.io/badge/DevOps-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![AI Engineering](https://img.shields.io/badge/AI%20Engineering-7B2FF7?style=for-the-badge)
+![Product Management](https://img.shields.io/badge/Product%20Management-00A98F?style=for-the-badge)
 ![MCA](https://img.shields.io/badge/MCA-Amity%20University%20Online-0A66C2?style=for-the-badge)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-zoonicloud.xyz-7B2FF7?style=flat-square&logo=googlechrome&logoColor=white)](https://zoonicloud.xyz)
@@ -50,19 +52,11 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Zooni's GitHub stats](https://github-readme-stats.vercel.app/api?username=Syeeda-Zooni&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Syeeda-Zooni&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Syeeda-Zooni&theme=tokyonight&hide_border=true)
-
-</div>
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![LLMs](https://img.shields.io/badge/LLMs-412991?style=for-the-badge)
+![System Design](https://img.shields.io/badge/System%20Design-0A66C2?style=for-the-badge)
 
 ---
 
